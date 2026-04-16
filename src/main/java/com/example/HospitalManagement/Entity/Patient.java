@@ -8,6 +8,7 @@ import lombok.Setter;
 import lombok.ToString;
 import org.hibernate.annotations.CreationTimestamp;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @ToString
@@ -18,19 +19,21 @@ public class Patient {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long Id;
+    private Long id;
 
     @Column(nullable = false, length=40)
-    private String Name;
+    private String name;
 
     @CreationTimestamp
     @Column(updatable = false)
     private LocalDateTime CreateIt;
 
     @Column(unique = true, nullable = false)
-    private String Email;
+    private String email;
 
-    private String Gender;
+    private LocalDate birthDate;
+
+    private String gender;
 
     @Column(name = "blood_group")
     @Enumerated(EnumType.STRING)
