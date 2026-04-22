@@ -1,4 +1,4 @@
-package com.example.HospitalManagement.bloodgroup;
+package com.example.HospitalManagement.Entity.bloodgroup;
 
 public enum BloodGroup {
     A_POSITIVE,

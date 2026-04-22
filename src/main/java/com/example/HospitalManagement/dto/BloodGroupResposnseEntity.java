@@ -1,7 +1,7 @@
 package com.example.HospitalManagement.dto;
 
 
-import com.example.HospitalManagement.bloodgroup.BloodGroup;
+import com.example.HospitalManagement.Entity.bloodgroup.BloodGroup;
 import lombok.*;
 
 @Data

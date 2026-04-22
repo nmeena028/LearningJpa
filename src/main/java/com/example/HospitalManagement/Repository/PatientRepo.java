@@ -1,7 +1,7 @@
 package com.example.HospitalManagement.Repository;
 
 import com.example.HospitalManagement.Entity.Patient;
-import com.example.HospitalManagement.bloodgroup.BloodGroup;
+import com.example.HospitalManagement.Entity.bloodgroup.BloodGroup;
 import com.example.HospitalManagement.dto.BloodGroupResposnseEntity;
 import jakarta.transaction.Transactional;
 import org.springframework.data.domain.Page;
@@ -42,6 +42,11 @@ public interface  PatientRepo extends JpaRepository<Patient,Long> {
     @Modifying
     @Query("UPDATE Patient p set p.name = :name where p.id =:id")
     int updateNameWithId(@Param("name") String name, @Param("id")Long id);
+
+
+//    @Query("SELECT p FROM Patient p LEFT JOIN FETCH p.appointments a LEFT JOIN FETCH a.doctor")//this is a find all appointment and doctors if we are find patient details
+    @Query("SELECT p FROM Patient p LEFT JOIN FETCH p.appointments")
+    List<Patient> findAllWithAppointment();
 
 
 

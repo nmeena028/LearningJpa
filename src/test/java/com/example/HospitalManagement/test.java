@@ -3,7 +3,6 @@ package com.example.HospitalManagement;
 import com.example.HospitalManagement.Entity.Patient;
 import com.example.HospitalManagement.Repository.PatientRepo;
 import com.example.HospitalManagement.Service.PatientService;
-import com.example.HospitalManagement.bloodgroup.BloodGroup;
 import com.example.HospitalManagement.dto.BloodGroupResposnseEntity;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,10 +11,7 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
 
-import java.time.LocalDate;
 import java.util.List;
-
-import static com.example.HospitalManagement.bloodgroup.BloodGroup.AB_POSITIVE;
 
 @SpringBootTest
 public class test {
@@ -30,8 +26,11 @@ public class test {
     @Test
     public void testPAtientRepo()
     {
-       List<Patient> allpatient= patientrepo.findAll();
-        System.out.println(allpatient);
+//       List<Patient> allpatient= patientrepo.findAll();
+//        System.out.println(allpatient);
+
+        List<Patient> allPatientWithAppointment=patientrepo.findAllWithAppointment();
+        System.out.println(allPatientWithAppointment);
     }
 
     @Test
@@ -58,4 +57,5 @@ public class test {
      for (Patient p: patient){
          System.out.println(p);}
      }
+
 }

@@ -15,3 +15,22 @@ VALUES
 ('Rohit Meena', 'rohit@gmail.com', '1996-09-10', 'Male', 'O_NEGATIVE'),
 
 ('Pooja Yadav', 'pooja@gmail.com', '2002-12-05', 'Female', 'AB_NEGATIVE');
+
+INSERT INTO doctor (name, specialization, email) VALUES
+('Dr. Amit Sharma', 'Cardiologist', 'amit.sharma@gmail.com'),
+('Dr. Priya Verma', 'Dermatologist', 'priya.verma@gmail.com'),
+('Dr. Rajesh Gupta', 'Orthopedic', 'rajesh.gupta@gmail.com'),
+('Dr. Neha Singh', 'Pediatrician', 'neha.singh@gmail.com'),
+('Dr. Ankit Jain', 'Neurologist', 'ankit.jain@gmail.com'),
+('Dr. Pooja Mehta', 'Gynecologist', 'pooja.mehta@gmail.com'),
+('Dr. Vikram Yadav', 'General Physician', 'vikram.yadav@gmail.com'),
+('Dr. Sneha Kapoor', 'ENT Specialist', 'sneha.kapoor@gmail.com'),
+('Dr. Rohit Agarwal', 'Oncologist', 'rohit.agarwal@gmail.com'),
+('Dr. Kavita Mishra', 'Psychiatrist', 'kavita.mishra@gmail.com');
+
+INSERT INTO appointment (local_date_time, reason, patient_id, doctor_id) VALUES
+('2026-04-25 10:30:00', 'Regular checkup', 1, 1),
+('2026-04-25 11:00:00', 'Skin allergy', 2, 2),
+('2026-04-25 11:30:00', 'Knee pain', 1, 3),
+('2026-04-25 12:00:00', 'Fever', 3, 1),
+('2026-04-25 12:30:00', 'Follow-up', 1, 1);

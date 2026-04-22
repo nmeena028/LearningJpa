@@ -26,4 +26,8 @@ public class PatientService {
 
         return p1;
     }
+
+    public void DeleteById(Long id){
+        patientrepo.deleteById(id);
+    }
 }
